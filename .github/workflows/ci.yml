@@ -14,6 +14,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
-      - name: Verify entry files
-        run: test -f index.html && test -f node_modules/boodoo/dist/css/boodoo.min.css
+          cache: npm
+      - run: npm ci
+      - name: Verify entry files and CDN references
+        run: |
+          test -f index.html
+          test -f node_modules/boodoo/dist/css/boodoo.min.css
+          test -f node_modules/boodoo/dist/js/boodoo.min.js
+          grep -q "boodoo@1.4.0" index.html
