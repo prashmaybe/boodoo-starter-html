@@ -23,3 +23,9 @@ Or simply open `index.html` directly in your browser (uses CDN fallback if `node
 ## Deployment
 
 Deploy the root directory to any static host (GitHub Pages, Netlify, Vercel, Cloudflare Pages).
+
+## Links
+
+- **Website**: https://boodooframework.com/
+- **GitHub**: https://github.com/prashmaybe/boodoo
+- **npm**: https://www.npmjs.com/package/boodoo
